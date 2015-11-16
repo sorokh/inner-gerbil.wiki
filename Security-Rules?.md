@@ -1,7 +1,7 @@
 # Roles
 * Currently roles are derived from party relationships. 
 * A Party can be marked as superadmin
-* *  A superadmin has the right to do some actions that are not allowed under the regular relationship derived rights.
+    *  A superadmin has the right to do some actions that are not allowed under the regular relationship derived rights.
 
 # Entity Access Rules
 ## Parties
